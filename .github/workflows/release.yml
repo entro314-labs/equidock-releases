@@ -55,6 +55,10 @@ jobs:
       # Homebrew: stable → `equidock`, prereleases → `equidock@alpha` /
       # `equidock@beta` (requires the HOMEBREW_TAP_TOKEN secret).
       product_name: 'equidock'
+      # The app requires macOS 26 (its Apple Intelligence library links FoundationModels), so the
+      # Mac legs build and smoke-test on macOS 26 runners; macOS 15 cannot launch the build.
+      macos_arm_runner: 'macos-26'
+      macos_intel_runner: 'macos-26-intel'
       homebrew_tap: 'entro314-labs/homebrew-tap'
       cask_desc: 'Personal dashboard and workspace canvas'
       cask_homepage: 'https://github.com/entro314-labs/equidock-releases'
