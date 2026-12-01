@@ -39,6 +39,8 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      id-token: write          # build-provenance attestation (Sigstore)
+      attestations: write      # stores the attestation on this repo
     with:
       app_display_name: 'equidock'
       project_path: '.'
